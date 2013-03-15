@@ -5,6 +5,8 @@ Good info on DHCP failover configuration: http://canonical.wordpress.com/2009/11
 ONA Configuration
 =================
 
+Failover
+--------
 DHCP failover is built into the core of ONA.  To enable DHCP failover for a DHCP pool you must do the following:
 
   * In the admin menu `Menu->Admin->Manage DHCP failover groups` you must select two existing hosts to be part of the failover pair.
