@@ -16,3 +16,5 @@ DHCP failover is built into the core of ONA.  To enable DHCP failover for a DHCP
   * That should be it.  Also ensure any firewall rules are updated so that failover traffic will flow between the peers on ports 647/847.
 
 Good info on DHCP failover configuration: http://canonical.wordpress.com/2009/11/22/dhcp-failover-with-isc-dhcp/
+
+That link is broken, try this: https://kb.isc.org/article/AA-00502/0/A-Basic-Guide-to-Configuring-DHCP-Failover.html
